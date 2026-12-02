@@ -35,6 +35,7 @@
 - `sitemap.xml` : 한/영/일 페이지와 hreflang, 대표 이미지. **새 페이지를 만들면 여기에 추가**하고 `lastmod` 날짜를 고치세요
 - `llms.txt` : AI가 읽는 브랜드 사실 요약. 가격·출시일 등 사실이 바뀌면 같이 고치세요
 - `minhwa/`, `en/minhwa/`, `ja/minhwa/` : 민화 소원 사전 (출처 있는 상징 설명)
+- `minhwa/<carp|longevity|peony|books|tiger|bat>/` : 그림별 페이지 (2026-12-03). `python3 tools/build-minhwa-pages.py` 가 허브 페이지의 설명을 가져와 만들고, 사이트맵·허브 링크도 맞춥니다. 설명은 허브(`minhwa/index.html`)에서 고친 뒤 스크립트를 다시 실행하세요. 그림별 첫 문장·선물 이야기·FAQ는 스크립트의 `SYMBOLS` 에서 고칩니다
 - 각 홈 `<head>`의 `application/ld+json` : 브랜드·FAQ·컬렉션 구조화 데이터. FAQ 문구를 바꾸면 이 안의 문구도 같이 바꿔야 합니다
 - 홈 하단 FAQ 섹션
 - 한국어 홈의 자동 언어 이동은 없앴고, 한국어가 아닌 브라우저에는 상단에 언어 안내 띠만 보입니다 (검색엔진이 한국어 페이지를 정상 수집하도록)
