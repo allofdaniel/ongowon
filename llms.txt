@@ -1,17 +1,18 @@
 # ONGOWON (온고원 · 溫故園)
 
-> ONGOWON is a Korean brand that turns the wishes found in Joseon-era Korean folk paintings (minhwa) into baby blankets and fabrics.
-> Status (as of 2026-11-15): the first collection is in preparation and nothing is on sale yet. Blanket designs and lifestyle photos on the site are AI-generated design drafts.
+> ONGOWON is a Korean brand that turns the wishes found in Joseon-era Korean folk paintings (minhwa) into blankets and fabrics.
+> Status (as of 2026-12-24): the first collection is in preparation and nothing is on sale yet. Blanket designs and lifestyle photos on the site are AI-generated design drafts.
 
-온고원은 조선 민화에 담긴 소원을 아기 담요와 패브릭으로 다시 짓는 한국 브랜드입니다. 이름은 온고지신(溫故知新)에서 왔습니다.
+온고원은 조선 민화에 담긴 소원을 담요와 패브릭으로 다시 짓는 한국 브랜드입니다. 이름은 온고지신(溫故知新)에서 왔습니다.
 현재 첫 컬렉션을 준비 중이며 아직 판매하지 않습니다. 사이트의 담요 그림과 사용 사진은 AI로 만든 디자인 시안입니다.
 
 ## Facts
 - Name: ONGOWON / 온고원 / 溫故園 (Japanese: 温故園)
-- What: baby blankets and swaddles printed with minhwa-style paintings; also planned: fabric posters, hanging scrolls, gift sets
+- What: blankets printed with minhwa-style paintings; also planned: fabric posters, hanging scrolls, gift sets
 - Collections (design drafts): Wish Minhwa (소원 민화), Zodiac Animals (띠 동물), Scenes of Joseon (조선의 풍경)
-- Designs currently shown: 학과 소나무, 연꽃 잉어, 모란, 천도복숭아, 책가도, 보름달, 달항아리, 아기 양, 붉은 말, 십장생 회전목마 · 파스텔, 궁궐 이야기 · 파스텔, 연날리기 하늘 · 파스텔, 모란 꽃밭 · 파스텔, 연날리기 하늘, 한옥 마을 지도, 황포돛배 항해, 남사당 놀이마당, 연못 정원, 아기 동물 행렬, 소나무 정자 나무집, 민화 올오버 패턴, 단청 · 십장생 회전목마, 단청 · 궁궐 이야기, 단청 · 회전목마, 단청 · 궁궐 메달리온, 단청 · 연못 정원, 단청 · 소나무 나무집
-- Gift use: planned for births, 100th-day celebrations and first birthdays, in a gift box with a card explaining each painting's wish
+- Intended users: general-use blankets for ages 14 and up; not a children's product (만 14세 이상 일반용, 어린이용 아님)
+- Designs currently shown: 학과 소나무, 연꽃 잉어, 모란, 천도복숭아, 책가도, 보름달, 달항아리, 양, 붉은 말, 십장생 회전목마 · 파스텔, 궁궐 이야기 · 파스텔, 연날리기 하늘 · 파스텔, 모란 꽃밭 · 파스텔, 연날리기 하늘, 한옥 마을 지도, 황포돛배 항해, 남사당 놀이마당, 연못 정원, 동물 행렬, 소나무 정자 나무집, 민화 올오버 패턴, 단청 · 십장생 회전목마, 단청 · 궁궐 이야기, 단청 · 회전목마, 단청 · 궁궐 메달리온, 단청 · 연못 정원, 단청 · 소나무 나무집
+- Gift use: planned for weddings, housewarmings, birthdays and new beginnings, in a gift box with a card explaining each painting's wish
 - Prices, materials and launch date: not announced yet
 - Contact: kjh012677@gmail.com · Instagram @ongo.won_archive
 
@@ -31,7 +32,7 @@
 - Symbol pages (Korean), one per symbol: [잉어](https://ongowon.com/minhwa/carp/), [학과 소나무·십장생](https://ongowon.com/minhwa/longevity/), [모란](https://ongowon.com/minhwa/peony/), [책가도](https://ongowon.com/minhwa/books/), [까치호랑이](https://ongowon.com/minhwa/tiger/), [박쥐](https://ongowon.com/minhwa/bat/)
 - [Minhwa symbol guide (English)](https://ongowon.com/en/minhwa/)
 - [Minhwa symbol guide (Japanese)](https://ongowon.com/ja/minhwa/)
-- [AI Minhwa Studio (Korean / English / Japanese UI, interactive AI)](https://ongowon.com/studio/): generate custom Ongowon Joseon minhwa baby blanket designs, 95×95cm cotton muslin blanket mockups, historical iconography citations, and wish postcards from a baby's nickname and wish (also accessible with `?lang=en` and `?lang=ja`)
+- [AI Minhwa Studio (Korean / English / Japanese UI, interactive AI)](https://ongowon.com/studio/): generate custom Ongowon Joseon minhwa blanket designs, 95×95cm cotton muslin blanket mockups, historical iconography citations, and wish postcards from a name and a wish (also accessible with `?lang=en` and `?lang=ja`)
 - [Wish Playground (Korean, interactive)](https://ongowon.com/wish/): quiz on real Joseon minhwa, wish-painting test, zodiac year and doljabi
 
 ## Links

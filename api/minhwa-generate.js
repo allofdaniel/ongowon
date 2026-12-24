@@ -70,7 +70,7 @@ const THEMES = {
     shortDesc: '백학·소나무·해·구름·불로초가 어우러진 영원한 건강의 소원',
     motifsEn: 'a gentle young red-crowned white crane standing beneath an arching Korean red pine tree with soft needles, pastel curling auspicious clouds, a soft coral rising sun, gentle celadon hills, and delicate lingzhi herbs',
     historicalContext:
-      '해·구름·산·물·바위·학·사슴·거북·소나무·불로초처럼 오래 사는 열 가지 자연물을 한 폭에 모아, 아이가 병치레 없이 건강하고 오래 살기를 기원하던 조선의 대표 길상화입니다.',
+      '해·구름·산·물·바위·학·사슴·거북·소나무·불로초처럼 오래 사는 열 가지 자연물을 한 폭에 모아, 병치레 없이 건강하고 오래 살기를 기원하던 조선의 대표 길상화입니다.',
     defaultWish: '아침 해 아래 소나무와 백학처럼 늘 맑고 건강하게 자라기를',
     citations: [
       {
@@ -99,7 +99,7 @@ const THEMES = {
     shortDesc: '꽃 중의 왕 모란과 나비가 전하는 넉넉하고 행복한 삶',
     motifsEn: 'lush blooming pastel blush-pink and cream-apricot Korean peonies with layered delicate petals, muted celadon-sage leaves, a gentle pair of pale butter-yellow butterflies, and a soft scholarly garden rock',
     historicalContext:
-      '모란은 크고 화려한 자태 때문에 "꽃 중의 왕(花王)"으로 불리며 조선 왕실과 민가에서 부귀·풍요·화목의 상징으로 사랑받았습니다. 아기에게 넉넉하고 따뜻한 복이 깃들기를 바라는 그림입니다.',
+      '모란은 크고 화려한 자태 때문에 "꽃 중의 왕(花王)"으로 불리며 조선 왕실과 민가에서 부귀·풍요·화목의 상징으로 사랑받았습니다. 넉넉하고 따뜻한 복이 깃들기를 바라는 그림입니다.',
     defaultWish: '활짝 핀 모란 꽃밭처럼 넉넉하고 사랑받는 날들이 가득하기를',
     citations: [
       {
@@ -128,7 +128,7 @@ const THEMES = {
     shortDesc: '푸른 물결을 박차고 오르는 황금 잉어와 연꽃의 등용문 이야기',
     motifsEn: 'a charming warm golden-apricot carp leaping gracefully upward above layered pastel indigo ocean waves with delicate white sea foam, framed by soft blush-pink lotus blossoms, celadon lotus pads, and a gentle pale coral sun',
     historicalContext:
-      '황하 상류 용문(龍門)의 거센 물결을 뛰어넘은 잉어가 용이 되었다는 등용문 고사에서 유래한 민화입니다. 아이가 어떤 관문도 지혜롭고 씩씩하게 넘어 큰 뜻을 펼치기를 바라는 마음을 담았습니다.',
+      '황하 상류 용문(龍門)의 거센 물결을 뛰어넘은 잉어가 용이 되었다는 등용문 고사에서 유래한 민화입니다. 어떤 관문도 지혜롭고 씩씩하게 넘어 큰 뜻을 펼치기를 바라는 마음을 담았습니다.',
     defaultWish: '푸른 바다를 힘차게 헤엄치는 황금 잉어처럼 건강하고 지혜롭게',
     citations: [
       {
@@ -157,7 +157,7 @@ const THEMES = {
     shortDesc: '서책·청화백자·문방사우에 담긴 총명함과 배움의 기쁨',
     motifsEn: 'an airy Joseon wooden scholar bookshelf arranged neatly with pastel thread-bound Korean books, a soft white Joseon moon jar, a pale indigo-and-white porcelain vase with a single plum blossom branch, calligraphy brushes, and a small peach and pomegranate',
     historicalContext:
-      '18세기 후반 문치(文治)를 꿈꾼 정조의 구상에서 비롯되어 19세기 민가로 확산된 대표 민화입니다. 서책과 문방사우, 길상 과일을 정갈하게 배치해 아이의 총명함과 깊은 실력을 기원했습니다.',
+      '18세기 후반 문치(文治)를 꿈꾼 정조의 구상에서 비롯되어 19세기 민가로 확산된 대표 민화입니다. 서책과 문방사우, 길상 과일을 정갈하게 배치해 총명함과 깊은 실력을 기원했습니다.',
     defaultWish: '호기심 가득한 눈빛으로 세상을 배우며 지혜롭고 단단하게 자라기를',
     citations: [
       {
@@ -183,10 +183,10 @@ const THEMES = {
     name: '색동조각보',
     hanja: '色洞褓',
     wish: '오복 · 무병장수 · 이음',
-    shortDesc: '천 조각을 한 땀씩 이어 아이의 복과 수명을 잇는 조선 조각보',
+    shortDesc: '천 조각을 한 땀씩 이어 복과 수명을 잇는 조선 조각보',
     motifsEn: 'a refined Korean traditional jogakbo patchwork textile composition in whisper-soft pastel obangsaek translucent ramie and silk squares (blush peach, butter cream, celadon green, misty sky indigo, warm ivory) with delicate hand-stitched gamchimjil seam lines and subtle tiny embroidered auspicious plum blossoms and stylized good-fortune motifs',
     historicalContext:
-      '조선 여인들이 고운 비단과 모시 조각을 정성껏 이어 만든 조각보는 복을 싸서 간직하고(福裹), 조각을 잇듯 아이의 명(命)을 길고 복되게 잇는다는 축원을 담았습니다. 오방색을 저염료 파스텔로 순화해 신생아에게 편안하게 재해석했습니다.',
+      '조선 여인들이 고운 비단과 모시 조각을 정성껏 이어 만든 조각보는 복을 싸서 간직하고(福裹), 조각을 잇듯 명(命)을 길고 복되게 잇는다는 축원을 담았습니다. 오방색을 저염료 파스텔로 순화해 편안하게 재해석했습니다.',
     defaultWish: '고운 조각보의 한 땀 한 땀처럼 복과 인연이 길고 따뜻하게 이어지기를',
     citations: [
       {
@@ -260,24 +260,24 @@ async function fetchJsonWithTimeout(url, init, timeoutMs = ATTEMPT_TIMEOUT_MS) {
 }
 
 async function generateEditorialPlan({ apiKey, theme, babyName, wishText }) {
-  const displayBaby = babyName || '우리 아기';
+  const displayBaby = babyName || '소중한 분';
   const fallback = {
     artworkTitle: babyName ? `${babyName}의 ${theme.name}` : `온고원 맞춤 ${theme.name}`,
     artPromptDetail: `${theme.motifsEn}, subtly inspired by the parent's blessing: "${wishText}"`,
     iconographySummary: `${displayBaby}를 위해 ${theme.name}(${theme.hanja})의 길상 도상을 중심으로 "${wishText}"라는 소원을 온고원 저염료 파스텔 민화로 재해석했습니다.`,
     postcardSalutation: `${displayBaby}에게`,
-    postcardMessage: `${wishText}. 조선의 옛 사람들이 가장 간절한 소원을 그림에 담아 아이 곁에 두었듯, ${theme.name}의 고운 기운이 ${displayBaby}의 첫 계절을 포근히 덮어주기를 바랍니다.`,
+    postcardMessage: `${wishText}. 조선의 옛 사람들이 가장 간절한 소원을 그림에 담아 곁에 두었듯, ${theme.name}의 고운 기운이 ${displayBaby}의 계절을 포근히 덮어주기를 바랍니다.`,
     textModel: 'fallback-curated',
   };
 
   const systemPrompt = [
-    'You are the chief Korean Minhwa art historian and editorial copywriter for ONGOWON (온고원), a luxury Korean newborn muslin blanket brand.',
-    'Given a baby nickname, a traditional Joseon Minhwa theme, and a parent wish/taemong in Korean, output ONLY valid JSON with these exact keys:',
+    'You are the chief Korean Minhwa art historian and editorial copywriter for ONGOWON (온고원), a Korean muslin blanket brand for adults.',
+    'Given a recipient name, a traditional Joseon Minhwa theme, and a wish in Korean, output ONLY valid JSON with these exact keys:',
     '{',
     '  "artworkTitle": "short poetic Korean title (8-22 chars, e.g. 복동이의 황금 약리도)",',
-    '  "artPromptDetail": "detailed English visual scene description (40-75 words) translating the parent wish/taemong imagery into authentic Joseon Minhwa motifs while strictly keeping the chosen theme and baby-friendly serenity; NO text/letters/characters in the image",',
-    '  "iconographySummary": "2-3 warm, scholarly Korean sentences connecting the parent wish/taemong to authentic Joseon Minhwa iconography and Ongowon low-dye pastel color harmony (no fabricated book titles or fake URLs)",',
-    '  "postcardSalutation": "short Korean salutation (e.g. 복동이에게 or 사랑하는 우리 아기에게)",',
+    '  "artPromptDetail": "detailed English visual scene description (40-75 words) translating the wish imagery into authentic Joseon Minhwa motifs while strictly keeping the chosen theme and calm serenity; NO text/letters/characters in the image",',
+    '  "iconographySummary": "2-3 warm, scholarly Korean sentences connecting the wish to authentic Joseon Minhwa iconography and Ongowon low-dye pastel color harmony (no fabricated book titles or fake URLs)",',
+    '  "postcardSalutation": "short Korean salutation (e.g. 복동이에게 or 사랑하는 소중한 분에게)",',
     '  "postcardMessage": "warm poetic Korean wish postcard blessing (2-3 sentences, 70-130 Korean chars, dignified editorial tone, no emojis)"',
     '}',
   ].join('\n');
@@ -335,10 +335,10 @@ async function generateEditorialPlan({ apiKey, theme, babyName, wishText }) {
 
 function buildOngowonImagePrompt(theme, artPromptDetail) {
   return [
-    `Authentic Joseon-era Korean Minhwa folk painting adapted by ONGOWON for a luxury organic cotton newborn swaddle blanket (${theme.name} / ${theme.hanja} motif).`,
+    `Authentic Joseon-era Korean Minhwa folk painting adapted by ONGOWON for a organic cotton throw blanket for adults (${theme.name} / ${theme.hanja} motif).`,
     `Scene: ${artPromptDetail}.`,
-    'Artistic Style: Heirloom Atelier-Choux-meets-Korean-Minhwa illustration painted on subtly textured warm cream hanji mulberry paper (#F7F3EB), delicate fine muted sepia-ink outlines, soft mineral pigment washes (분채 채색), gentle baby-friendly proportions, serene museum-grade composition.',
-    'Color & Textile Safety Rules: Low-saturation KC-safe pastel Obangsaek mineral palette only (soft apricot-coral, celadon sage green, misty indigo blue, pale peony blush, warm butter cream). Preserve generous breathable warm ivory hanji negative space (at least 35% light cream ground, 여백의 미) for low-dye newborn fabric printing. No neon colors, no heavy dark solid fills, no harsh shadows.',
+    'Artistic Style: Heirloom Atelier-Choux-meets-Korean-Minhwa illustration painted on subtly textured warm cream hanji mulberry paper (#F7F3EB), delicate fine muted sepia-ink outlines, soft mineral pigment washes (분채 채색), gentle balanced proportions, serene museum-grade composition.',
+    'Color & Textile Safety Rules: Low-saturation pastel Obangsaek mineral palette only (soft apricot-coral, celadon sage green, misty indigo blue, pale peony blush, warm butter cream). Preserve generous breathable warm ivory hanji negative space (at least 35% light cream ground, 여백의 미) for low-dye fabric printing. No neon colors, no heavy dark solid fills, no harsh shadows.',
     'Framing: Centered harmonious square 1:1 full-bleed flat painting suitable for a 95x95cm carré blanket. STRICTLY NO text, NO Korean/Chinese/English letters, NO calligraphy, NO red stamp seals, NO borders or picture frames, NO watermarks.',
   ].join(' ');
 }
@@ -482,7 +482,7 @@ module.exports = async function handler(req, res) {
     // 1. Generate Korean iconography interpretation, wish postcard copy, and tailored art direction
     const plan = await generateEditorialPlan({ apiKey, theme, babyName, wishText });
 
-    // 2. Compose Ongowon proprietary Minhwa + low-dye KC-safe pastel prompt and generate artwork
+    // 2. Compose Ongowon proprietary Minhwa + low-dye pastel prompt and generate artwork
     const imagePrompt = buildOngowonImagePrompt(theme, plan.artPromptDetail);
     const imgResult = await generateMinhwaImage({ apiKey, prompt: imagePrompt });
 
@@ -511,7 +511,7 @@ module.exports = async function handler(req, res) {
       textModel: plan.textModel,
       image: imgResult.image,
       artworkTitle: plan.artworkTitle,
-      babyName: babyName || '우리 아기',
+      babyName: babyName || '소중한 분',
       wishText,
       theme: {
         id: theme.id,
@@ -532,7 +532,7 @@ module.exports = async function handler(req, res) {
       palette: theme.palette,
       spec: {
         size: '95 × 95 cm (까레 정사각)',
-        fabric: '오가닉 100% 40수 면 거즈 · KC 영유아 안전 기준 설계',
+        fabric: '오가닉 100% 40수 면 거즈 (시안 사양)',
         dyeRule: '저염료 파스텔 오방색 · 한지 여백 35%+ 저자극 나염 규칙',
       },
       quota: updatedQuota,

@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://ongowon.com/</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <xhtml:link rel="alternate" hreflang="ko" href="https://ongowon.com/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://ongowon.com/en/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://ongowon.com/ja/"/>
@@ -37,7 +37,7 @@
   </url>
   <url>
     <loc>https://ongowon.com/en/</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <xhtml:link rel="alternate" hreflang="ko" href="https://ongowon.com/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://ongowon.com/en/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://ongowon.com/ja/"/>
@@ -45,7 +45,7 @@
   </url>
   <url>
     <loc>https://ongowon.com/ja/</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <xhtml:link rel="alternate" hreflang="ko" href="https://ongowon.com/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://ongowon.com/en/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://ongowon.com/ja/"/>
@@ -53,7 +53,7 @@
   </url>
   <url>
     <loc>https://ongowon.com/minhwa/</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <xhtml:link rel="alternate" hreflang="ko" href="https://ongowon.com/minhwa/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://ongowon.com/en/minhwa/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://ongowon.com/ja/minhwa/"/>
@@ -61,7 +61,7 @@
   </url>
   <url>
     <loc>https://ongowon.com/en/minhwa/</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <xhtml:link rel="alternate" hreflang="ko" href="https://ongowon.com/minhwa/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://ongowon.com/en/minhwa/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://ongowon.com/ja/minhwa/"/>
@@ -69,7 +69,7 @@
   </url>
   <url>
     <loc>https://ongowon.com/ja/minhwa/</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <xhtml:link rel="alternate" hreflang="ko" href="https://ongowon.com/minhwa/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://ongowon.com/en/minhwa/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://ongowon.com/ja/minhwa/"/>
@@ -77,7 +77,7 @@
   </url>
   <url>
     <loc>https://ongowon.com/studio/</loc>
-    <lastmod>2026-11-27</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <xhtml:link rel="alternate" hreflang="ko" href="https://ongowon.com/studio/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://ongowon.com/studio/?lang=en"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://ongowon.com/studio/?lang=ja"/>
@@ -86,38 +86,38 @@
   </url>
   <url>
     <loc>https://ongowon.com/wish/</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-12-24</lastmod>
   </url>
   <url>
     <loc>https://ongowon.com/linktree/</loc>
-    <lastmod>2026-11-18</lastmod>
+    <lastmod>2026-12-24</lastmod>
   </url>
   <url>
     <loc>https://ongowon.com/minhwa/carp/</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <image:image><image:loc>https://ongowon.com/images/carp.jpg</image:loc></image:image>
   </url>
   <url>
     <loc>https://ongowon.com/minhwa/longevity/</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <image:image><image:loc>https://ongowon.com/images/crane.jpg</image:loc></image:image>
   </url>
   <url>
     <loc>https://ongowon.com/minhwa/peony/</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <image:image><image:loc>https://ongowon.com/images/peony.jpg</image:loc></image:image>
   </url>
   <url>
     <loc>https://ongowon.com/minhwa/books/</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <image:image><image:loc>https://ongowon.com/images/books.jpg</image:loc></image:image>
   </url>
   <url>
     <loc>https://ongowon.com/minhwa/tiger/</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-24</lastmod>
   </url>
   <url>
     <loc>https://ongowon.com/minhwa/bat/</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-24</lastmod>
   </url>
 </urlset>
